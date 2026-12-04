@@ -30,7 +30,14 @@
         <a class="nav-item" href="/customer" target="_blank" rel="noopener"><span>🛒</span><b data-en="Customer Ordering" data-km="អេក្រង់អតិថិជន">Customer Ordering</b></a>
         <a class="nav-item" href="/kitchen" target="_blank" rel="noopener"><span>👨‍🍳</span><b data-en="Kitchen Display" data-km="អេក្រង់ផ្ទះបាយ">Kitchen Display</b></a>
       </nav>
-      <div class="sidebar-bottom"><div class="user-avatar">OA</div><div><strong>FoodHub Admin</strong><small>Administrator</small></div><span class="online-dot"></span></div>
+      <div class="sidebar-bottom" id="sidebarUser">
+        <div class="user-avatar" id="userAvatar">FH</div>
+        <div style="min-width:0;flex:1">
+          <strong id="sidebarUserName">FoodHub User</strong>
+          <small id="sidebarUserRole">Staff</small>
+        </div>
+        <button type="button" class="secondary-btn" id="logoutBtn" style="padding:5px 8px;font-size:11px">Logout</button>
+      </div>
     </aside>
     <main class="main">
       <header class="topbar">
